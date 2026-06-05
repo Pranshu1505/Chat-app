@@ -22,10 +22,6 @@ A real-time one-to-one chat application built with Node.js, Express, MongoDB, an
 ## ⚙️ Installation
 
 ```bash
-# Clone karo
-git clone https://github.com/Pranshu1505/Chat-app.git
-cd Chat-app
-
 # Dependencies install karo
 npm install
 
