@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat App</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #11998e, #38ef7d);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container { text-align: center; color: white; padding: 20px; }
+    .icon { font-size: 80px; margin-bottom: 20px; }
+    h1 { font-size: 42px; font-weight: 800; margin-bottom: 10px; }
+    p { font-size: 18px; opacity: 0.85; margin-bottom: 50px; }
+    .buttons { display: flex; gap: 20px; justify-content: center; }
+    .btn {
+      padding: 16px 48px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-register { background: white; color: #11998e; }
+    .btn-login { background: transparent; color: white; border: 3px solid white; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">💬</div>
+    <h1>Chat App</h1>
+    <p>Real-time messaging — fast, simple, secure</p>
+    <div class="buttons">
+      <a href="/register.html" class="btn btn-register">📝 Register</a>
+      <a href="/index.html" class="btn btn-login">🔐 Login</a>
+    </div>
+  </div>
+</body>
+</html>
