@@ -9,7 +9,7 @@ const server = http.createServer(app)
 const io = socketIO(server)
 
 app.use(express.json())
-app.use(express.static('public'))
+// app.use(express.static('public'))
 
 // MongoDB connect
 mongoose.connect(process.env.MONGO_URL)
@@ -27,6 +27,7 @@ require('./socket/socketHandler')(io)
 app.get('/', (req, res) => {
   res.redirect('/landing.html')
 })
+app.use(express.static('public'))
 
 server.listen(process.env.PORT || 3000, () => {
   console.log(`Server chal raha hai: http://localhost:${process.env.PORT || 3000}`)
